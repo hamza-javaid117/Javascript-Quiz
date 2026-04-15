@@ -23,7 +23,7 @@ let quiz = {
       correct: "H2O"
     },
     {
-      question: "Sun kya hai?",
+      question: "what is sun?",
       options: ["Planet", "Star", "Moon"],
       correct: "Star"
     },
